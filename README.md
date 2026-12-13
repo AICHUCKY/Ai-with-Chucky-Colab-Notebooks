@@ -1,4 +1,8 @@
 # Ai-with-Chucky-Colab-Notebooks
+### Baidu Unlimited SVG
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AICHUCKY/Ai-with-Chucky-Colab-Notebooks/blob/main/Baidu%20Unlimited%20SVG%20Colab.ipynb)
+
+
 ### Minimax H3 Image
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AICHUCKY/Ai-with-Chucky-Colab-Notebooks/blob/main/Minimax_H3_Image.ipynb)
 
