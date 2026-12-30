@@ -1,4 +1,9 @@
 # Ai-with-Chucky-Colab-Notebooks
+
+### ComfyUI Colab Notebook
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AICHUCKY/Ai-with-Chucky-Colab-Notebooks/blob/main/ComfyUI%20Colab%20Cloud%20Studio.ipynb)
+
+
 ### Baidu Unlimited SVG
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AICHUCKY/Ai-with-Chucky-Colab-Notebooks/blob/main/Baidu%20Unlimited%20SVG%20Colab.ipynb)
 
@@ -21,9 +26,6 @@
 
 ### Yue2 Text to Music Colab Version
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AICHUCKY/Ai-with-Chucky-Colab-Notebooks/blob/main/Yue2_text2music.ipynb)
-
-### ComfyUI Optimized V2 notebook
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AICHUCKY/Ai-with-Chucky-Colab-Notebooks/blob/main/ComfyUI_Optimized_V2.ipynb)
 
 
 ### Ace Step 1.5 XL Turbo Community Version
